@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Exercícios práticos de JavaScript e manipulação do DOM.">
+  <title>Exercícios de JavaScript e DOM</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topo">
+    <p class="etiqueta">Prática de programação</p>
+    <h1>JavaScript e manipulação do DOM</h1>
+    <p>Dez exercícios curtos para praticar lógica, eventos e elementos da página.</p>
+  </header>
+  <main>
+    <section class="painel" aria-labelledby="console-title">
+      <h2 id="console-title">Exercícios 1 a 3 · Console</h2>
+      <p>Abra as ferramentas do navegador com <kbd>F12</kbd> e selecione a aba Console para ver os resultados.</p>
+    </section>
+    <section class="painel">
+      <h2>Exercício 4 · Trocar o título</h2>
+      <h3 id="titulo-demo">Olá! Este é o título inicial.</h3>
+      <button id="botao-titulo" type="button">Trocar texto</button>
+    </section>
+    <section class="painel">
+      <h2>Exercício 5 · Alternar classe</h2>
+      <div id="caixa-demo" class="caixa">Clique no botão para mudar esta caixa.</div>
+      <button id="botao-caixa" type="button">Ativar ou desativar destaque</button>
+    </section>
+    <section class="painel">
+      <h2>Exercício 6 · Ler um texto</h2>
+      <label for="texto-entrada">Digite algo</label>
+      <div class="linha">
+        <input id="texto-entrada" type="text" placeholder="Seu texto">
+        <button id="botao-texto" type="button">Mostrar texto</button>
+      </div>
+      <p id="texto-resultado" class="resultado" aria-live="polite"></p>
+    </section>
+    <section class="painel">
+      <h2>Exercício 7 · Verificar idade</h2>
+      <label for="idade-entrada">Sua idade</label>
+      <div class="linha">
+        <input id="idade-entrada" type="number" min="0" placeholder="Ex.: 18">
+        <button id="botao-idade" type="button">Verificar</button>
+      </div>
+      <p id="idade-resultado" class="resultado" aria-live="polite"></p>
+    </section>
+    <section class="painel">
+      <h2>Exercício 8 · Adicionar item fixo</h2>
+      <button id="botao-item-fixo" type="button">Adicionar item</button>
+      <ul id="lista-fixa" class="lista"></ul>
+    </section>
+    <section class="painel">
+      <h2>Exercício 9 · Criar e remover itens</h2>
+      <label for="item-entrada">Nome do item</label>
+      <div class="linha">
+        <input id="item-entrada" type="text" placeholder="Ex.: Estudar JavaScript">
+        <button id="botao-item" type="button">Adicionar</button>
+      </div>
+      <p class="ajuda">Clique em um item da lista para removê-lo.</p>
+      <ul id="lista-itens" class="lista"></ul>
+    </section>
+    <section class="painel">
+      <h2>Exercício 10 · Formulário sem recarregar</h2>
+      <form id="form-nome">
+        <label for="nome-entrada">Seu nome</label>
+        <div class="linha">
+          <input id="nome-entrada" type="text" required placeholder="Digite seu nome">
+          <button type="submit">Enviar</button>
+        </div>
+      </form>
+      <p id="form-resultado" class="resultado" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer><p>Feito para praticar JavaScript, eventos e DOM.</p></footer>
+</body>
+</html>
