@@ -1,0 +1,180 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 32px 18px;
+  display: grid;
+  place-items: start center;
+  background: linear-gradient(145deg, #087487, #07536c);
+  color: #163b3a;
+}
+
+.cartao {
+  width: min(100%, 580px);
+  margin-top: clamp(24px, 8vh, 88px);
+  padding: 34px 36px 30px;
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  border-radius: 18px;
+  background: #e6f5da;
+  box-shadow: 0 18px 48px rgba(0, 36, 48, 0.24);
+}
+
+h1 {
+  margin: 0 0 24px;
+  color: #164c47;
+  font-size: clamp(1.65rem, 5vw, 2rem);
+  line-height: 1.2;
+}
+
+.formulario {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.formulario input {
+  min-width: 0;
+  flex: 1;
+  padding: 13px 14px;
+  border: 1px solid #b8d4bd;
+  border-radius: 9px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.46);
+  color: #183d39;
+  font: inherit;
+  font-size: 1rem;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.formulario input::placeholder {
+  color: #698a7b;
+}
+
+.formulario input:focus {
+  border-color: #0789ad;
+  box-shadow: 0 0 0 3px rgba(7, 137, 173, 0.16);
+}
+
+.botao {
+  border: 0;
+  border-radius: 9px;
+  color: #fff;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+  transition: transform 140ms ease, filter 140ms ease;
+}
+
+.botao:hover {
+  filter: brightness(1.07);
+}
+
+.botao:active {
+  transform: translateY(1px);
+}
+
+.botao:focus-visible,
+.checkbox-tarefa:focus-visible {
+  outline: 3px solid #164c47;
+  outline-offset: 3px;
+}
+
+.botao-adicionar {
+  padding: 0 19px;
+  background: #0789ad;
+}
+
+.lista-tarefas {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tarefa {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 9px 10px 9px 12px;
+  border: 1px solid rgba(87, 137, 105, 0.16);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.37);
+}
+
+.checkbox-tarefa {
+  width: 19px;
+  height: 19px;
+  flex: 0 0 auto;
+  margin: 0;
+  accent-color: #069a91;
+  cursor: pointer;
+}
+
+.texto-tarefa {
+  min-width: 0;
+  flex: 1;
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+
+.tarefa.concluida .texto-tarefa {
+  color: #71867a;
+  text-decoration: line-through;
+}
+
+.botao-excluir {
+  flex: 0 0 auto;
+  padding: 8px 11px;
+  background: #b95e54;
+  font-size: 0.9rem;
+}
+
+.mensagem-vazia {
+  margin: 4px 0 0;
+  padding: 13px 4px;
+  color: #58796a;
+  text-align: center;
+}
+
+.visualmente-oculto {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 20px 14px;
+  }
+
+  .cartao {
+    margin-top: 28px;
+    padding: 26px 20px 22px;
+  }
+
+  .formulario {
+    gap: 8px;
+  }
+
+  .botao-adicionar {
+    padding: 0 14px;
+  }
+}
