@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#087b8d">
+  <title>Minhas tarefas</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="cartao">
+    <h1>Minhas tarefas</h1>
+
+    <form id="formulario-tarefa" class="formulario">
+      <label class="visualmente-oculto" for="campo-tarefa">Digite uma nova tarefa</label>
+      <input
+        id="campo-tarefa"
+        name="tarefa"
+        type="text"
+        placeholder="Digite uma nova tarefa"
+        maxlength="120"
+        autocomplete="off"
+        required
+      >
+      <button class="botao botao-adicionar" type="submit">Adicionar</button>
+    </form>
+
+    <ul id="lista-tarefas" class="lista-tarefas" aria-live="polite"></ul>
+  </main>
+</body>
+</html>
