@@ -73,7 +73,7 @@ h2 { margin: 0; font-size: 19px; }
 .dados { display: grid; grid-template-columns: 1fr 1fr; gap: 17px; margin-top: 22px; }
 .dado { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
 .dado-label { color: #82909a; font-size: 11px; }
-.dado strong { overflow-wrap: anywhere; font-size: 14px; font-weight: 600; }
+.dado-valor { overflow-wrap: anywhere; font-size: 14px; font-weight: 600; }
 footer { display: flex; align-items: center; gap: 8px; margin-top: 30px; color: #8a989f; font-size: 10px; }
 .status-ponto { width: 7px; height: 7px; border-radius: 50%; background: #46a77b; }
 .rodape-fundo { position: absolute; bottom: 18px; color: #b0bec4; font-size: 9px; font-weight: 700; letter-spacing: 2px; }
