@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Consulte endereços brasileiros de forma rápida usando o CEP.">
+  <title>BuscaCEP | Encontre um endereço</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="pagina">
+    <section class="painel" aria-labelledby="titulo">
+      <div class="marca"><span class="marca-icone" aria-hidden="true">⌖</span><span>BuscaCEP</span></div>
+      <p class="etiqueta">CONSULTA DE ENDEREÇO</p>
+      <h1 id="titulo">Encontre um endereço pelo CEP.</h1>
+      <p class="descricao">Digite o CEP e descubra o endereço completo em poucos segundos.</p>
+
+      <form id="form-cep" novalidate>
+        <label for="input-cep">CEP</label>
+        <div class="campo-busca">
+          <input type="text" id="input-cep" maxlength="9" placeholder="Ex.: 30130-010" autocomplete="postal-code" inputmode="numeric" required>
+          <button type="submit" id="btn-buscar"><span>Buscar endereço</span><span aria-hidden="true">→</span></button>
+        </div>
+        <p class="dica">Informe os 8 números do CEP, com ou sem hífen.</p>
+      </form>
+
+      <p id="mensagem" role="status" aria-live="polite"></p>
+
+      <section id="resultado" class="resultado oculto" aria-live="polite">
+        <div class="resultado-topo">
+          <div>
+            <p class="etiqueta">ENDEREÇO LOCALIZADO</p>
+            <h2>Resultado da consulta</h2>
+          </div>
+          <span class="selo">✓ Encontrado</span>
+        </div>
+        <div class="dados">
+          <div class="dado"><span class="dado-label">CEP</span><strong id="res-cep"></strong></div>
+          <div class="dado"><span class="dado-label">Logradouro</span><strong id="res-logradouro"></strong></div>
+          <div class="dado"><span class="dado-label">Bairro</span><strong id="res-bairro"></strong></div>
+          <div class="dado"><span class="dado-label">Cidade / UF</span><strong id="res-cidade"></strong></div>
+        </div>
+      </section>
+      <footer><span class="status-ponto"></span> Dados consultados em tempo real pela API ViaCEP</footer>
+    </section>
+    <div class="rodape-fundo" aria-hidden="true">BUSCA SIMPLES. INFORMAÇÃO PRECISA.</div>
+  </main>
+</body>
+</html>
